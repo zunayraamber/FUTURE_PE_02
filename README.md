@@ -58,3 +58,32 @@ The project uses the R-A-P-T-F framework:
 ## Disclaimer
 
 This project is an AI-generated marketing concept. Business claims must be verified before publishing. The scripts are proposed creative content, not verified customer testimonials.
+## Evaluation and Testing
+
+The project includes:
+
+- Prompt and output evaluation
+- Platform-specific content comparison
+- A/B testing strategy
+- Generic vs structured prompt comparison
+- AI-generated content execution screenshots
+
+## Project Status
+
+- [x] Structured prompt development
+- [x] UGC hook generation
+- [x] Instagram Reels script
+- [x] YouTube Shorts script
+- [x] Facebook ad script
+- [x] CTA variations
+- [x] Prompt evaluation
+- [x] Platform comparison
+- [x] A/B testing plan
+- [x] Prompt comparison
+
+## Future Scope
+
+- Produce original UGC video assets.
+- Conduct real campaign testing.
+- Analyse engagement and conversion metrics.
+- Refine prompts using performance data.
